@@ -17,6 +17,16 @@ SoC/DRAM/AXI/NAND 학습 내용을 하나의 정적 가이드북으로 정리한
 
 ![DRAM bank hierarchy](preview/socbook-bank-hierarchy.png)
 
+### AXI DMA Preview Candidates
+
+- [Chapter map](preview/socbook-axidma-chapter-map.png)
+- [Driver mental model](preview/socbook-axidma-driver-model.png)
+- [Architecture blocks](preview/socbook-axidma-architecture.png)
+- [Burst timing simulation](preview/socbook-axidma-burst-timing.png)
+- [AXI-Stream pipeline](preview/socbook-axidma-stream-pipeline.png)
+- [Scatter-Gather simulation](preview/socbook-axidma-scatter-gather.png)
+- [CSR memory map](preview/socbook-axidma-csr-map.png)
+
 ## Topics
 
 - SoC overview and semiconductor categories
